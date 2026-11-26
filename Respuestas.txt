@@ -1,0 +1,37 @@
+PRÁCTICA 4 — SIS-211
+Ejercicio 1
+1. Book es la clase; book1 es una instancia.
+2. Dos objetos.
+3. No, contienen datos diferentes.
+4. Cambia el título de book1, no el de book2.
+
+Ejercicio 3
+1. El docente se crea independientemente y el curso recibe su referencia.
+
+Ejercicio 4
+1. Car crea Engine.
+2. Dentro del constructor de Car.
+3. El motor es un componente creado y administrado por el automóvil en este modelo.
+
+Ejercicio 8
+1. name y age.
+2. studentId y career.
+3. extends establece la herencia de una clase.
+4. super() llama al constructor de la clase padre; también puede recibir argumentos.
+5. Permite aprovechar atributos y métodos existentes sin duplicarlos.
+
+Preguntas de reflexión
+1. Una clase define una estructura y un objeto es una instancia concreta.
+2. Los atributos almacenan el estado del objeto.
+3. Los métodos implementan sus comportamientos.
+4. Inicializa el objeto al crearlo.
+5. Protege el estado interno y controla su acceso mediante métodos.
+6. public permite acceso externo; private restringe el acceso directo a la propia clase.
+7. Los getters consultan valores y los setters permiten modificarlos de forma controlada.
+8. List permite gestionar colecciones ordenadas sin exigir un tamaño fijo.
+9. List es una interfaz y ArrayList es una implementación basada en un arreglo dinámico.
+10. En agregación las partes pueden existir independientemente; en composición pertenecen al objeto principal y su ciclo de vida está ligado a él en el modelo.
+11. Una clase hija reutiliza miembros accesibles y comportamientos de la clase padre.
+12. extends declara la relación de herencia entre clases.
+13. super() invoca el constructor de la clase padre.
+14. Los comportamientos comunes se implementan en la clase padre y pueden reutilizarse en las hijas.
